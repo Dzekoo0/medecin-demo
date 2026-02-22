@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — Dr. Laurent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <nav class="navbar scrolled" id="navbar">
+    <a href="index.html" class="logo">
+      <svg viewBox="0 0 24 24" class="logo-icon"><line x1="12" y1="2" x2="12" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+      <span>Dr. Laurent</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link"><span>01</span> Accueil</a></li>
+      <li><a href="services.html" class="nav-link active"><span>02</span> Services</a></li>
+      <li><a href="rendez-vous.html" class="nav-link"><span>03</span> Rendez-vous</a></li>
+      <li><a href="contact.html" class="nav-link"><span>04</span> Contact</a></li>
+    </ul>
+    <a href="rendez-vous.html" class="btn-rdv">Prendre RDV <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+    <button class="burger" id="burger"><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <ul><li><a href="index.html">Accueil</a></li><li><a href="services.html">Services</a></li><li><a href="rendez-vous.html">Rendez-vous</a></li><li><a href="contact.html">Contact</a></li></ul>
+  </div>
+
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <span class="section-label">02 — Services</span>
+      <h1>Nos <em>expertises</em><br>médicales</h1>
+      <p>Une prise en charge complète et personnalisée, avec des tarifs en secteur 1, sans dépassement d'honoraires.</p>
+    </div>
+    <div class="page-hero-deco"></div>
+  </section>
+
+  <section class="services-list">
+    <div class="svc-item reveal-card">
+      <div class="svc-num">01</div>
+      <div class="svc-icon-wrap"><span>🩺</span></div>
+      <div class="svc-body">
+        <h3>Médecine Générale</h3>
+        <p>Consultations pour adultes et enfants, gestion des pathologies aiguës, renouvellement d'ordonnances, certificats médicaux. Un médecin traitant disponible et à l'écoute.</p>
+        <div class="svc-tags">
+          <span>Adultes</span><span>Enfants</span><span>Ordonnances</span><span>Certificats</span>
+        </div>
+      </div>
+      <div class="svc-price">
+        <span class="price-amt">25€</span>
+        <span class="price-label">Secteur 1</span>
+      </div>
+    </div>
+
+    <div class="svc-item reveal-card">
+      <div class="svc-num">02</div>
+      <div class="svc-icon-wrap"><span>💉</span></div>
+      <div class="svc-body">
+        <h3>Vaccinations</h3>
+        <p>Mise à jour du carnet vaccinal selon le calendrier national, grippe saisonnière, COVID-19, préparation aux voyages internationaux avec les vaccins recommandés.</p>
+        <div class="svc-tags">
+          <span>Grippe</span><span>COVID-19</span><span>Voyages</span><span>Enfants</span>
+        </div>
+      </div>
+      <div class="svc-price">
+        <span class="price-amt">Inclus</span>
+        <span class="price-label">Consultation</span>
+      </div>
+    </div>
+
+    <div class="svc-item reveal-card">
+      <div class="svc-num">03</div>
+      <div class="svc-icon-wrap"><span>🩸</span></div>
+      <div class="svc-body">
+        <h3>Bilans de Santé</h3>
+        <p>Prescription d'analyses biologiques, électrocardiogramme (ECG), mesures tensionnelles, bilans préventifs personnalisés selon votre profil et vos antécédents.</p>
+        <div class="svc-tags">
+          <span>ECG</span><span>Analyses</span><span>Prévention</span><span>Tension</span>
+        </div>
+      </div>
+      <div class="svc-price">
+        <span class="price-amt">25€</span>
+        <span class="price-label">Bilan complet</span>
+      </div>
+    </div>
+
+    <div class="svc-item reveal-card">
+      <div class="svc-num">04</div>
+      <div class="svc-icon-wrap"><span>🧠</span></div>
+      <div class="svc-body">
+        <h3>Maladies Chroniques</h3>
+        <p>Suivi régulier du diabète de type 1 et 2, hypertension artérielle, asthme, insuffisance cardiaque. Plans de soins personnalisés et coordination avec les spécialistes.</p>
+        <div class="svc-tags">
+          <span>Diabète</span><span>Hypertension</span><span>Asthme</span><span>Cardiologie</span>
+        </div>
+      </div>
+      <div class="svc-price">
+        <span class="price-amt">25€</span>
+        <span class="price-label">Consultation</span>
+      </div>
+    </div>
+
+    <div class="svc-item reveal-card">
+      <div class="svc-num">05</div>
+      <div class="svc-icon-wrap"><span>🤰</span></div>
+      <div class="svc-body">
+        <h3>Gynécologie de Proximité</h3>
+        <p>Frottis cervico-utérins, contraception (pilule, stérilet, implant), suivi de grossesse au premier trimestre, ménopause et traitement hormonal.</p>
+        <div class="svc-tags">
+          <span>Frottis</span><span>Contraception</span><span>Grossesse</span><span>Ménopause</span>
+        </div>
+      </div>
+      <div class="svc-price">
+        <span class="price-amt">25€</span>
+        <span class="price-label">Consultation</span>
+      </div>
+    </div>
+
+    <div class="svc-item reveal-card">
+      <div class="svc-num">06</div>
+      <div class="svc-icon-wrap"><span>👴</span></div>
+      <div class="svc-body">
+        <h3>Gériatrie & Visites à Domicile</h3>
+        <p>Suivi médical des personnes âgées, évaluation cognitive, prévention des chutes. Visites à domicile possibles pour les patients à mobilité réduite.</p>
+        <div class="svc-tags">
+          <span>Seniors</span><span>Domicile</span><span>Cognition</span><span>PMR</span>
+        </div>
+      </div>
+      <div class="svc-price">
+        <span class="price-amt">35€</span>
+        <span class="price-label">Domicile</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="cta-content">
+      <h2>Prêt à prendre soin<br>de <em>votre santé ?</em></h2>
+      <a href="rendez-vous.html" class="btn-primary btn-large"><span>Réserver une consultation</span><div class="btn-shine"></div></a>
+    </div>
+    <div class="cta-deco"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="80" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/><line x1="100" y1="30" x2="100" y2="170" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/><line x1="30" y1="100" x2="170" y2="100" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/></svg></div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo"><svg viewBox="0 0 24 24"><line x1="12" y1="2" x2="12" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>Dr. Laurent</div>
+        <p>12 Rue de la Santé, 75013 Paris</p>
+        <p class="footer-tel">📞 01 23 45 67 89</p>
+      </div>
+      <div class="footer-nav"><h4>Navigation</h4><ul><li><a href="index.html">Accueil</a></li><li><a href="services.html">Services</a></li><li><a href="rendez-vous.html">Rendez-vous</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-nav"><h4>Urgences</h4><ul><li>SAMU <strong>15</strong></li><li>Pompiers <strong>18</strong></li><li>Police <strong>17</strong></li></ul></div>
+      <div class="footer-nav"><h4>Infos</h4><ul><li>Secteur 1</li><li>Carte vitale acceptée</li><li>Accès PMR</li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 Cabinet Médical Dr. Laurent</p><p>Réalisé avec soin ✦ Paris</p></div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
